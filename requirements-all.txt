@@ -156,7 +156,7 @@ rich==13.9.4
 rsa==4.9
 s3transfer==0.10.4
 schema==0.7.7
-setuptools==75.6.0
+setuptools==78.1.1
 six==1.17.0
 slack-sdk==3.33.5
 snowflake-connector-python==3.12.4
