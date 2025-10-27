@@ -105,7 +105,7 @@ psycopg2-binary==2.9.10
 pyarrow==18.1.0
 pyasn1==0.6.1
 pyasn1-modules==0.4.1
-pycares==4.5.0
+pycares==4.9.0
 pycparser==2.22
 pygithub==2.5.0
 pygments==2.18.0
