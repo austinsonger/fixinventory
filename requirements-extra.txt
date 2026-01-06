@@ -111,7 +111,7 @@ pygithub==2.5.0
 pygments==2.18.0
 pyjwt[crypto]==2.10.1
 pymysql==1.1.1
-pynacl==1.5.0
+pynacl==1.6.2
 pyopenssl==24.3.0
 pyparsing==3.2.0
 python-arango==8.1.3
